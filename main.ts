@@ -36,3 +36,8 @@ const posts = loadPosts();
 const handle = checkList(posts);
 console.log(`boost-x day three: ${posts.length} post(s) by @${handle}`);
 for (const post of posts) console.log(`- ${post}`);
+console.log(
+  posts.length === 4
+    ? "all four hourly posts are in; this is the final list"
+    : `${4 - posts.length} hourly post(s) still to come today`,
+);
